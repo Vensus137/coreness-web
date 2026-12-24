@@ -1,0 +1,718 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coreness — an independent studio of digital products and applied AI</title>
+<meta name="description" content="Beautiful. Smart. All the way. Digital products and applied AI — from a small idea to a complete product. One author, one standard. Discuss your idea on Telegram.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F5F1E8">
+<link rel="canonical" href="https://coreness.tech/en/">
+<link rel="alternate" hreflang="ru" href="https://coreness.tech/">
+<link rel="alternate" hreflang="en" href="https://coreness.tech/en/">
+<link rel="alternate" hreflang="x-default" href="https://coreness.tech/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Coreness">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Coreness — an independent studio of digital products and applied AI">
+<meta property="og:description" content="Beautiful. Smart. All the way. Digital products and applied AI — from a small idea to a complete product. One author, one standard. Discuss your idea on Telegram.">
+<meta property="og:url" content="https://coreness.tech/en/">
+<meta property="og:image" content="https://coreness.tech/og/en.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Coreness — an independent studio of digital products and applied AI. Beautiful. Smart. All the way.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Coreness — an independent studio of digital products and applied AI">
+<meta name="twitter:description" content="Beautiful. Smart. All the way. Digital products and applied AI — from a small idea to a complete product. One author, one standard. Discuss your idea on Telegram.">
+<meta name="twitter:image" content="https://coreness.tech/og/en.png">
+<meta name="twitter:image:alt" content="Coreness — an independent studio of digital products and applied AI. Beautiful. Smart. All the way.">
+<script>
+document.documentElement.className = 'js';
+(function () {
+  var KEY = 'coreness:lang';
+  var isFile = location.protocol === 'file:';
+  document.addEventListener('click', function (ev) {
+    if (ev.defaultPrevented || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+    var a = ev.target && ev.target.closest ? ev.target.closest('[data-lang]') : null;
+    if (!a || (a.target && a.target !== '_self')) return;
+    var to = a.getAttribute('data-lang');
+    ev.preventDefault();
+    location.href = to === 'ru' ? (isFile ? '../index.html?lang=ru' : '../?lang=ru') : '?lang=en';
+  });
+  var q = /[?&]lang=(ru|en)(?:&|$)/.exec(location.search);
+  if (q && q[1] === 'en') {
+    try { localStorage.setItem(KEY, 'en'); } catch (e) {}
+    return;
+  }
+  if (q && q[1] === 'ru') {
+    try { localStorage.setItem(KEY, 'ru'); } catch (e) {}
+    location.replace((isFile ? '../index.html' : '../') + '?lang=ru' + location.hash);
+  }
+})();
+</script>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <symbol id="i-arrow-ur" viewBox="0 0 16 16"><path d="M4 12 12 4M5.4 4H12v6.6"/></symbol>
+  <symbol id="i-arrow-d" viewBox="0 0 16 16"><path d="M8 2.6v10.8M3.5 9 8 13.5 12.5 9"/></symbol>
+  <symbol id="i-arrow-r" viewBox="0 0 16 16"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 16 16"><path d="M3 8.5 6.5 12 13 4.5"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 16 16"><rect x="2.5" y="2.5" width="4.4" height="4.4" rx="1"/><rect x="9.1" y="2.5" width="4.4" height="4.4" rx="1"/><rect x="2.5" y="9.1" width="4.4" height="4.4" rx="1"/><rect x="9.1" y="9.1" width="4.4" height="4.4" rx="1"/></symbol>
+  <symbol id="i-tasks" viewBox="0 0 16 16"><rect x="2.5" y="2.5" width="11" height="11" rx="2.4"/><path d="m5.3 8 1.9 2 3.6-4"/></symbol>
+  <symbol id="i-data" viewBox="0 0 16 16"><path d="M3 13V8.5M6.5 13V4.5M10 13V6.5M13.5 13V2.8"/></symbol>
+  <symbol id="i-sliders" viewBox="0 0 16 16"><path d="M2.5 4.5h11M2.5 11.5h11"/><circle cx="6" cy="4.5" r="1.7"/><circle cx="10.5" cy="11.5" r="1.7"/></symbol>
+  <symbol id="i-search" viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.2"/><path d="m10.2 10.2 3 3"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 16 16"><path d="M4 11.2h8c-.8-.9-1.2-2-1.2-3.6a2.8 2.8 0 0 0-5.6 0c0 1.6-.4 2.7-1.2 3.6ZM6.8 13a1.3 1.3 0 0 0 2.4 0"/></symbol>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="#top" aria-label="Coreness — back to top">
+      <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M19.43 18.69A10 10 0 1 1 19.43 5.31" fill="none" stroke="currentColor" stroke-width="1.45"/>
+        <path d="M16.46 16.01A6 6 0 1 1 16.46 7.99" fill="none" stroke="currentColor" stroke-width="1.45"/>
+        <circle cx="12" cy="12" r="2.1" fill="#B23A20"/>
+      </svg>
+      <span class="brand-name">Coreness</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#scale"><span class="nav-no" aria-hidden="true">01</span>Scale</a>
+      <a href="#approach"><span class="nav-no" aria-hidden="true">02</span>Approach</a>
+      <a href="#contact"><span class="nav-no" aria-hidden="true">03</span>Contact</a>
+    </nav>
+    <div class="header-tools">
+      <div class="lang-switch" data-lang-switch role="group" aria-label="Page language">
+        <a href="../index.html?lang=ru" lang="ru" data-lang="ru" aria-label="RU — русская версия">RU</a>
+        <span class="lang-sep" aria-hidden="true">/</span>
+        <a href="?lang=en" lang="en" data-lang="en" aria-current="true" aria-label="EN — English version">EN</a>
+      </div>
+      <a class="header-tg" href="https://t.me/Vensus137" target="_blank" rel="noopener" aria-label="Message on Telegram — opens in a new tab">Telegram<svg class="ico" aria-hidden="true" focusable="false"><use href="#i-arrow-ur"/></svg></a>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <p class="hero-eyebrow"><span class="dot" aria-hidden="true"></span>Coreness · independent studio</p>
+      <h1 class="hero-title" id="hero-title">
+        <span class="hero-line">Beautiful.</span>
+        <span class="hero-line">Smart.</span>
+        <span class="hero-line hero-line--accent">All the way.</span>
+      </h1>
+      <div class="hero-body">
+        <p class="hero-lede">A studio for digital products and <span class="nowrap">applied AI</span>. First the core of the problem — then everything else: interface, logic, automation, code. From&nbsp;a small idea to a complete product.</p>
+        <div class="hero-actions">
+          <a class="btn btn--primary" href="https://t.me/Vensus137" target="_blank" rel="noopener" aria-label="Discuss your idea — opens in a new tab">Discuss your idea<svg class="ico" aria-hidden="true" focusable="false"><use href="#i-arrow-ur"/></svg></a>
+          <a class="btn btn--ghost" href="#scale">See the scale<svg class="ico" aria-hidden="true" focusable="false"><use href="#i-arrow-d"/></svg></a>
+        </div>
+      </div>
+      <figure class="core-figure">
+        <div class="core-art" role="img" aria-label="Diagram: a core at the centre, surrounded by interface, logic, automation and code">
+          <svg class="core-svg" viewBox="0 0 400 400" aria-hidden="true" focusable="false">
+            <defs>
+              <radialGradient id="core-fill" cx="46%" cy="42%" r="62%">
+                <stop offset="0" stop-color="#FCF9F2"/>
+                <stop offset=".68" stop-color="#F0EADB"/>
+                <stop offset="1" stop-color="#E6DECB"/>
+              </radialGradient>
+            </defs>
+            <circle cx="200" cy="200" r="168" fill="url(#core-fill)"/>
+            <g class="core-ticks">
+              <circle cx="200" cy="200" r="174" fill="none" stroke="currentColor" stroke-width="5" stroke-dasharray="1.15 21.63"/>
+              <circle cx="200" cy="200" r="184" fill="none" stroke="currentColor" stroke-width="1" opacity=".38"/>
+            </g>
+            <g class="core-guides" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="1 5">
+              <path d="M245.3 245.3 318.8 318.8M154.7 154.7 81.2 81.2M245.3 154.7 318.8 81.2M154.7 245.3 81.2 318.8"/>
+            </g>
+            <g class="core-rings" fill="none" stroke="currentColor" stroke-width="1">
+              <circle cx="200" cy="200" r="168" opacity=".28"/>
+              <circle cx="200" cy="200" r="140" opacity=".24"/>
+              <circle cx="200" cy="200" r="112" opacity=".34"/>
+              <circle cx="200" cy="200" r="86" opacity=".55"/>
+              <circle cx="200" cy="200" r="60" opacity=".82"/>
+            </g>
+            <path class="core-arc" d="M285.8 128A112 112 0 0 1 297 256" fill="none" stroke="#B23A20" stroke-width="2.4" stroke-linecap="round"/>
+            <circle cx="297" cy="256" r="4" fill="#B23A20"/>
+            <circle cx="112.2" cy="154.7" r="3" fill="#B23A20"/>
+            <circle cx="200" cy="200" r="38" fill="none" stroke="currentColor" stroke-width="1" opacity=".42"/>
+            <circle cx="200" cy="200" r="12" fill="#B23A20"/>
+          </svg>
+          <span class="core-tag core-tag--tl"><i aria-hidden="true"></i>interface</span>
+          <span class="core-tag core-tag--tr"><i aria-hidden="true"></i>logic</span>
+          <span class="core-tag core-tag--bl"><i aria-hidden="true"></i>code</span>
+          <span class="core-tag core-tag--br"><i aria-hidden="true"></i>automation</span>
+          <span class="core-center">core</span>
+        </div>
+        <figcaption>Fig. 01 — the core, and everything around it.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="scale section" id="scale" aria-labelledby="scale-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-head-main">
+          <p class="kicker"><span class="kicker-no">01</span>One scale, four stops</p>
+          <h2 class="display" id="scale-title"><span class="h-line">Any scale.</span> <span class="h-line h-line--em">One standard.</span></h2>
+        </div>
+        <p class="section-intro">Not a menu of services. One approach at different levels — from a targeted fix to a complete product. Every stop on the scale is the same work, only deeper.</p>
+      </div>
+
+      <div class="scale-tabs" role="tablist" aria-label="Scale of work">
+        <button class="scale-tab" type="button" role="tab" id="tab-process" aria-controls="panel-process" aria-selected="true" tabindex="0" data-tab="process">
+          <span class="tab-no" aria-hidden="true">01</span>
+          <span class="tab-name">Process</span>
+        </button>
+        <button class="scale-tab" type="button" role="tab" id="tab-assistant" aria-controls="panel-assistant" aria-selected="false" tabindex="-1" data-tab="assistant">
+          <span class="tab-no" aria-hidden="true">02</span>
+          <span class="tab-name">Assistant</span>
+        </button>
+        <button class="scale-tab" type="button" role="tab" id="tab-interface" aria-controls="panel-interface" aria-selected="false" tabindex="-1" data-tab="interface">
+          <span class="tab-no" aria-hidden="true">03</span>
+          <span class="tab-name">Interface</span>
+        </button>
+        <button class="scale-tab" type="button" role="tab" id="tab-product" aria-controls="panel-product" aria-selected="false" tabindex="-1" data-tab="product">
+          <span class="tab-no" aria-hidden="true">04</span>
+          <span class="tab-name">Product</span>
+        </button>
+      </div>
+
+      <div class="scale-panels">
+
+        <section class="scale-panel" id="panel-process" role="tabpanel" aria-labelledby="tab-process" data-panel="process" tabindex="0">
+          <figure class="stage" role="img" aria-label="Process desk — visual etude">
+            <div class="stage-bar">
+              <span class="stage-no">Etude 01 / 04</span>
+              <span class="stage-name">The process desk</span>
+            </div>
+            <div class="scene scene-process">
+              <div class="sp-top">
+                <div class="sp-title">
+                  <span class="sp-kicker">Scenario · Setup requests</span>
+                  <span class="sp-h">Setup request</span>
+                </div>
+                <span class="sp-live"><i aria-hidden="true"></i>in progress</span>
+              </div>
+
+              <ol class="sp-rail">
+                <li class="sp-step is-done">
+                  <span class="sp-node" aria-hidden="true"></span>
+                  <span class="sp-step-no">01</span>
+                  <span class="sp-step-label">Request received</span>
+                  <span class="sp-step-time">09:41</span>
+                </li>
+                <li class="sp-step is-done">
+                  <span class="sp-node" aria-hidden="true"></span>
+                  <span class="sp-step-no">02</span>
+                  <span class="sp-step-label">Data checked</span>
+                  <span class="sp-step-time">09:42</span>
+                </li>
+                <li class="sp-step is-current">
+                  <span class="sp-node" aria-hidden="true"></span>
+                  <span class="sp-step-no">03</span>
+                  <span class="sp-step-label">Decision needed</span>
+                  <span class="sp-step-time">now</span>
+                </li>
+                <li class="sp-step">
+                  <span class="sp-node" aria-hidden="true"></span>
+                  <span class="sp-step-no">04</span>
+                  <span class="sp-step-label">Reminder sent</span>
+                  <span class="sp-step-time">next</span>
+                </li>
+                <li class="sp-step">
+                  <span class="sp-node" aria-hidden="true"></span>
+                  <span class="sp-step-no">05</span>
+                  <span class="sp-step-label">Done</span>
+                  <span class="sp-step-time">—</span>
+                </li>
+              </ol>
+
+              <div class="sp-grid">
+                <div class="sp-decision">
+                  <div class="sp-decision-top">
+                    <span class="sp-chip"><i aria-hidden="true"></i>Step 03 · decision needed</span>
+                    <span class="sp-stamp">Data checked</span>
+                  </div>
+                  <p class="sp-q">Confirm the start date?</p>
+                  <p class="sp-note">Every check is done — one human decision is left. Until it’s made, the scenario waits here.</p>
+                  <dl class="sp-facts">
+                    <div><dt>Channel</dt><dd>website</dd></div>
+                    <div><dt>Checks</dt><dd>passed</dd></div>
+                    <div><dt>Decision</dt><dd>with a human</dd></div>
+                  </dl>
+                  <div class="sp-comment">
+                    <span class="sp-comment-label">Comment</span>
+                    <span class="sp-comment-box">The start date is agreed with the requester<span class="sp-caret" aria-hidden="true"></span></span>
+                  </div>
+                  <div class="sp-actions">
+                    <span class="sp-btn sp-btn--fill">Confirm</span>
+                    <span class="sp-btn">Request changes</span>
+                  </div>
+                  <p class="sp-next">Next in the scenario: <b>reminder</b> <span aria-hidden="true">→</span> <b>done</b></p>
+                </div>
+                <div class="sp-side">
+                  <div class="sp-box">
+                    <span class="sp-box-title">Checks</span>
+                    <ul class="sp-checks">
+                      <li><i aria-hidden="true"></i>Required fields</li>
+                      <li><i aria-hidden="true"></i>Duplicate request</li>
+                      <li><i aria-hidden="true"></i>Open slot</li>
+                    </ul>
+                  </div>
+                  <div class="sp-box">
+                    <span class="sp-box-title">Log</span>
+                    <ol class="sp-log">
+                      <li><span class="sp-log-time">09:41</span><span>Request received</span></li>
+                      <li><span class="sp-log-time">09:42</span><span>Data checked</span></li>
+                      <li class="is-current"><span class="sp-log-time">09:42</span><span>Decision needed</span></li>
+                    </ol>
+                  </div>
+                  <div class="sp-rule">
+                    <span class="sp-box-title">Rule</span>
+                    <p>A step that needs a decision cannot be skipped: until a human answers, the scenario does not move on.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </figure>
+          <p class="stage-caption">A visual etude: fictional data and names, not a client project.</p>
+          <div class="panel-copy">
+            <div class="panel-copy-head">
+              <p class="panel-kicker">Stop 01 · The process desk</p>
+              <h3>The routine disappears. The result stays.</h3>
+            </div>
+            <div class="panel-copy-body">
+              <p>Requests, data, reminders, approvals — the work that takes manual effort every day becomes a sequence of steps and checks that runs on its own.</p>
+              <p>You stay where a decision is needed. The rest runs by itself — and stays visible as a whole: what follows what, where it stopped, and why.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="scale-panel" id="panel-assistant" role="tabpanel" aria-labelledby="tab-assistant" data-panel="assistant" tabindex="0" hidden>
+          <figure class="stage" role="img" aria-label="Assistant window — visual etude">
+            <div class="stage-bar">
+              <span class="stage-no">Etude 02 / 04</span>
+              <span class="stage-name">The assistant window</span>
+            </div>
+            <div class="scene scene-assistant">
+              <div class="sa-top">
+                <div class="sa-crumb">
+                  <svg class="sa-appmark" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M19.43 18.69A10 10 0 1 1 19.43 5.31" fill="none" stroke="currentColor" stroke-width="1.6"/>
+                    <path d="M16.46 16.01A6 6 0 1 1 16.46 7.99" fill="none" stroke="currentColor" stroke-width="1.6"/>
+                    <circle cx="12" cy="12" r="2.1" fill="#B23A20"/>
+                  </svg>
+                  <span>Tasks</span><span class="sa-slash" aria-hidden="true">/</span><span class="sa-crumb-current">Reply to the request</span>
+                </div>
+                <div class="sa-top-meta">
+                  <span class="sa-saved"><i aria-hidden="true"></i>saved</span>
+                  <span class="sa-avatar" aria-hidden="true">K</span>
+                </div>
+              </div>
+
+              <div class="sa-grid">
+                <aside class="sa-context">
+                  <p class="sa-label">Task context</p>
+                  <div class="sa-quote">
+                    <span class="sa-quote-label">Message</span>
+                    <p>“I want requests from the site and email to land in one place, and reminders to go out on their own.”</p>
+                  </div>
+                  <dl class="sa-facts">
+                    <div><dt>Goal</dt><dd>Reply and suggest the next step</dd></div>
+                    <div><dt>Tone</dt><dd>calm, to the point</dd></div>
+                    <div><dt>Basis</dt><dd>only what the request says</dd></div>
+                    <div><dt>Channels</dt><dd>website and email</dd></div>
+                    <div><dt>Constraint</dt><dd>no promises on timing</dd></div>
+                  </dl>
+                  <p class="sa-context-foot"><i aria-hidden="true"></i>context gathered from the request</p>
+                </aside>
+
+                <div class="sa-work">
+                  <div class="sa-doc-head">
+                    <span class="sa-doc-kicker">Reply · draft</span>
+                    <span class="sa-doc-title">Automation request</span>
+                  </div>
+                  <div class="sa-doc">
+                    <p>Hello! Thank you for describing the task in detail. When would you like to launch?</p>
+                    <p class="sa-target">It sounds like you don’t need a new tool — you need one clear scenario: requests gather in one place, and you can see what needs an answer.</p>
+                  </div>
+
+                  <div class="sa-assist">
+                    <div class="sa-assist-head">
+                      <span class="sa-assist-glyph" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" focusable="false"><path d="M19.43 18.69A10 10 0 1 1 19.43 5.31" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M16.46 16.01A6 6 0 1 1 16.46 7.99" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="12" cy="12" r="2.1" fill="#B23A20"/></svg>
+                      </span>
+                      <span class="sa-assist-name">Assistant</span>
+                      <span class="sa-assist-rule" aria-hidden="true"></span>
+                      <span class="sa-assist-state">the decision is yours</span>
+                    </div>
+                    <div class="sa-hint">
+                      <span class="sa-mini">Suggestion</span>
+                      <p>The request doesn’t mention a timeline. Ask for it in the first paragraph — the reply will get more concrete.</p>
+                    </div>
+                    <div class="sa-draft">
+                      <div class="sa-draft-head">
+                        <span class="sa-mini">Draft ready</span>
+                        <span class="sa-draft-meta">one sentence</span>
+                      </div>
+                      <p class="sa-draft-text">I suggest a short call: I’ll sketch the scenario and it will become clear where to start.</p>
+                      <div class="sa-assist-foot">
+                        <span class="sa-actions">
+                          <span class="sa-btn sa-btn--accept">Accept</span>
+                          <span class="sa-btn">Dismiss</span>
+                        </span>
+                        <span class="sa-hint-foot">appears in the text — or disappears</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </figure>
+          <p class="stage-caption">A visual etude: fictional data and names, not a client project.</p>
+          <div class="panel-copy">
+            <div class="panel-copy-head">
+              <p class="panel-kicker">Stop 02 · The assistant window</p>
+              <h3>AI inside the product, not a separate chat window.</h3>
+            </div>
+            <div class="panel-copy-body">
+              <p>The assistant lives where the work happens: it sees the context, suggests the next step, takes on the draft work. A layer of the product, not a separate service.</p>
+              <p>It doesn’t compete with the interface for attention: it appears when it’s useful and goes quiet when the work is done. The decision stays with you.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="scale-panel" id="panel-interface" role="tabpanel" aria-labelledby="tab-interface" data-panel="interface" tabindex="0" hidden>
+          <figure class="stage" role="img" aria-label="Editorial mini-site — visual etude">
+            <div class="stage-bar">
+              <span class="stage-no">Etude 03 / 04</span>
+              <span class="stage-name">The editorial mini-site</span>
+            </div>
+            <div class="scene scene-interface">
+              <div class="si-top">
+                <span class="si-logo">Column<span class="si-logo-dot">.</span></span>
+                <span class="si-nav">
+                  <span class="si-nav-current">Latest issue</span>
+                  <span>Archive</span>
+                  <span>About the journal</span>
+                </span>
+                <span class="si-issue">Issue 07</span>
+              </div>
+
+              <div class="si-feature">
+                <div class="si-feature-copy">
+                  <p class="si-kicker">Space · Attention</p>
+                  <p class="si-title">Silence<br>as <em>material</em></p>
+                  <p class="si-deck">On pauses, light, and things that don’t shout.</p>
+                  <p class="si-pull">“Remove what’s extra — and you can hear the room breathe.”</p>
+                  <span class="si-read">Read on<svg class="ico" aria-hidden="true" focusable="false"><use href="#i-arrow-r"/></svg></span>
+                </div>
+                <div class="si-art">
+                  <svg viewBox="0 0 480 392" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+                    <defs>
+                      <linearGradient id="si-window" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0" stop-color="#D2643F"/>
+                        <stop offset=".55" stop-color="#B23A20"/>
+                        <stop offset="1" stop-color="#7E2817"/>
+                      </linearGradient>
+                      <linearGradient id="si-floor" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0" stop-color="#F3E7CF"/>
+                        <stop offset="1" stop-color="#E3D2B4"/>
+                      </linearGradient>
+                      <pattern id="si-grain" width="14" height="14" patternUnits="userSpaceOnUse">
+                        <circle cx="2" cy="3" r=".7" fill="#15130F" opacity=".22"/>
+                        <circle cx="9" cy="8" r=".6" fill="#15130F" opacity=".18"/>
+                        <circle cx="5" cy="12" r=".55" fill="#FBF8F0" opacity=".35"/>
+                        <circle cx="12" cy="1" r=".5" fill="#FBF8F0" opacity=".3"/>
+                      </pattern>
+                    </defs>
+                    <rect width="480" height="392" fill="#E8DFCC"/>
+                    <rect width="480" height="312" fill="#E5DBC6"/>
+                    <circle cx="388" cy="118" r="118" fill="#DED0B4" opacity=".55"/>
+                    <rect y="312" width="480" height="80" fill="url(#si-floor)"/>
+                    <path d="M0 312H480" stroke="#15130F" stroke-width="1.4"/>
+                    <path d="M52 312V150a88 88 0 0 1 176 0v162Z" fill="url(#si-window)"/>
+                    <circle cx="172" cy="178" r="41" fill="#F3DDB9" opacity=".92"/>
+                    <path d="M140 92V312M52 214H228" stroke="#F5EDDD" stroke-width="2.4" opacity=".7"/>
+                    <path d="M52 150a88 88 0 0 1 176 0" fill="none" stroke="#15130F" stroke-width="1.4"/>
+                    <path d="M52 312V150a88 88 0 0 1 176 0v162" fill="none" stroke="#15130F" stroke-width="1.4"/>
+                    <path d="M60 312h160l164 76H244Z" fill="#F8EFD9" opacity=".5"/>
+                    <path d="M244 388 421 312h35l-12 76Z" fill="#B23A20" opacity=".1"/>
+                    <ellipse cx="352" cy="326" rx="72" ry="9" fill="#15130F" opacity=".16"/>
+                    <path d="M330 320c-15-31-15-45 2-64l25-1c17 19 17 34 3 65Z" fill="#15130F"/>
+                    <path d="M342 255V186M342 223c-17-15-27-17-40-12M342 206c15-16 27-22 42-20M342 236c-13-11-24-12-35-9" fill="none" stroke="#15130F" stroke-width="2" stroke-linecap="round"/>
+                    <ellipse cx="305" cy="183" rx="11" ry="5" transform="rotate(-38 305 183)" fill="#15130F"/>
+                    <ellipse cx="383" cy="187" rx="12" ry="5.5" transform="rotate(-24 383 187)" fill="#15130F"/>
+                    <ellipse cx="310" cy="228" rx="9" ry="4.5" transform="rotate(-16 310 228)" fill="#15130F"/>
+                    <path d="M328 320h57v8h-57Z" fill="#15130F" opacity=".9"/>
+                    <rect x="378" y="322" width="30" height="52" fill="#15130F" opacity=".82"/>
+                    <rect x="378" y="322" width="30" height="4" fill="#B23A20"/>
+                    <rect width="480" height="392" fill="url(#si-grain)"/>
+                    <rect x="0.75" y="0.75" width="478.5" height="390.5" fill="none" stroke="#15130F" stroke-width="1.5"/>
+                  </svg>
+                </div>
+              </div>
+
+              <div class="si-bottom">
+                <span class="si-bottom-title">In this issue</span>
+                <ol class="si-list">
+                  <li><span class="si-list-no">01</span><span class="si-list-name">Light without a lamp</span></li>
+                  <li><span class="si-list-no">02</span><span class="si-list-name">A thing and its shadow</span></li>
+                  <li><span class="si-list-no">03</span><span class="si-list-name">The room that keeps quiet</span></li>
+                </ol>
+              </div>
+            </div>
+          </figure>
+          <p class="stage-caption">A visual etude: fictional data and names, not a client project.</p>
+          <div class="panel-copy">
+            <div class="panel-copy-head">
+              <p class="panel-kicker">Stop 03 · The editorial mini-site</p>
+              <h3>A site, an app, a dashboard worth opening.</h3>
+            </div>
+            <div class="panel-copy-body">
+              <p>An interface is the product’s voice: typography, rhythm, pauses, clear states. It should be beautiful not in a screenshot but in daily use.</p>
+              <p>Every screen is built around the one action a person came to do. The rest is breathing room, order, and nothing extra.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="scale-panel" id="panel-product" role="tabpanel" aria-labelledby="tab-product" data-panel="product" tabindex="0" hidden>
+          <figure class="stage" role="img" aria-label="Product shell — visual etude">
+            <div class="stage-bar">
+              <span class="stage-no">Etude 04 / 04</span>
+              <span class="stage-name">The product shell</span>
+            </div>
+            <div class="scene scene-product">
+              <div class="spr-shell">
+                <aside class="spr-side">
+                  <div class="spr-brand">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                      <path d="M19.43 18.69A10 10 0 1 1 19.43 5.31" fill="none" stroke="currentColor" stroke-width="1.7"/>
+                      <path d="M16.46 16.01A6 6 0 1 1 16.46 7.99" fill="none" stroke="currentColor" stroke-width="1.7"/>
+                      <circle cx="12" cy="12" r="2.2" fill="#E58B70"/>
+                    </svg>
+                    <span>Shift</span>
+                  </div>
+                  <div class="spr-nav">
+                    <span class="spr-nav-item is-active"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-grid"/></svg>Overview</span>
+                    <span class="spr-nav-item"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-tasks"/></svg>Tasks</span>
+                    <span class="spr-nav-item"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-data"/></svg>Data</span>
+                    <span class="spr-nav-item"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-sliders"/></svg>Settings</span>
+                  </div>
+                  <div class="spr-user">
+                    <span class="spr-avatar" aria-hidden="true">S</span>
+                    <span class="spr-user-text"><b>Studio</b><small>owner</small></span>
+                  </div>
+                </aside>
+
+                <div class="spr-main">
+                  <div class="spr-top">
+                    <span class="spr-crumb">Workspace <i aria-hidden="true">/</i> Launch</span>
+                    <span class="spr-tools">
+                      <span class="spr-search"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-search"/></svg>Search</span>
+                      <span class="spr-bell"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-bell"/></svg></span>
+                    </span>
+                  </div>
+
+                  <div class="spr-head">
+                    <div>
+                      <span class="spr-kicker">Product launch</span>
+                      <span class="spr-h">Overview</span>
+                    </div>
+                    <span class="spr-ready"><i aria-hidden="true"></i>Ready to launch</span>
+                  </div>
+
+                  <div class="spr-cards">
+                    <div class="spr-card spr-card--launch">
+                      <div class="spr-card-head">
+                        <span class="spr-card-title">Build</span>
+                        <span class="spr-card-tag">core and layers</span>
+                      </div>
+                      <div class="spr-steps">
+                        <span class="spr-step is-done"><i aria-hidden="true"><svg class="ico" focusable="false"><use href="#i-check"/></svg></i>Core</span>
+                        <span class="spr-step is-done"><i aria-hidden="true"><svg class="ico" focusable="false"><use href="#i-check"/></svg></i>Interface</span>
+                        <span class="spr-step is-done"><i aria-hidden="true"><svg class="ico" focusable="false"><use href="#i-check"/></svg></i>Logic</span>
+                        <span class="spr-step is-done"><i aria-hidden="true"><svg class="ico" focusable="false"><use href="#i-check"/></svg></i>Automation</span>
+                        <span class="spr-step is-done"><i aria-hidden="true"><svg class="ico" focusable="false"><use href="#i-check"/></svg></i>AI</span>
+                      </div>
+                      <div class="spr-progress" aria-hidden="true"><i></i></div>
+                      <dl class="spr-facts">
+                        <div><dt>Scenarios</dt><dd>checked</dd></div>
+                        <div><dt>Channels</dt><dd>connected</dd></div>
+                        <div><dt>Access</dt><dd>configured</dd></div>
+                      </dl>
+                      <div class="spr-launch-foot">
+                        <span>The core is built, the layers are in place.</span>
+                        <span class="spr-ready spr-ready--small"><i aria-hidden="true"></i>ready</span>
+                      </div>
+                    </div>
+
+                    <div class="spr-card spr-card--tasks">
+                      <div class="spr-card-head">
+                        <span class="spr-card-title">Tasks</span>
+                        <span class="spr-card-tag">closed</span>
+                      </div>
+                      <ul class="spr-tasks">
+                        <li class="is-done"><i aria-hidden="true"><svg class="ico" focusable="false"><use href="#i-check"/></svg></i>Build the core</li>
+                        <li class="is-done"><i aria-hidden="true"><svg class="ico" focusable="false"><use href="#i-check"/></svg></i>Check the scenarios</li>
+                        <li class="is-done"><i aria-hidden="true"><svg class="ico" focusable="false"><use href="#i-check"/></svg></i>Set up the data</li>
+                        <li class="is-done"><i aria-hidden="true"><svg class="ico" focusable="false"><use href="#i-check"/></svg></i>Grant access</li>
+                      </ul>
+                    </div>
+
+                    <div class="spr-card spr-card--data">
+                      <div class="spr-card-head">
+                        <span class="spr-card-title">Data</span>
+                        <span class="spr-card-tag">this week</span>
+                      </div>
+                      <div class="spr-chart">
+                        <svg viewBox="0 0 360 88" aria-hidden="true" focusable="false">
+                          <g fill="#D8CFBC">
+                            <rect x="6" y="46" width="30" height="36" rx="2"/>
+                            <rect x="56" y="30" width="30" height="52" rx="2"/>
+                            <rect x="106" y="52" width="30" height="30" rx="2"/>
+                            <rect x="156" y="20" width="30" height="62" rx="2"/>
+                            <rect x="206" y="38" width="30" height="44" rx="2"/>
+                            <rect x="256" y="12" width="30" height="70" rx="2"/>
+                            <rect x="306" y="26" width="30" height="56" rx="2"/>
+                          </g>
+                          <path d="M21 40 71 25 121 46 171 15 221 34 271 8 321 22" fill="none" stroke="#15130F" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+                          <g fill="#15130F">
+                            <circle cx="21" cy="40" r="3"/><circle cx="71" cy="25" r="3"/><circle cx="121" cy="46" r="3"/><circle cx="171" cy="15" r="3"/>
+                            <circle cx="221" cy="34" r="3"/><circle cx="271" cy="8" r="3"/><circle cx="321" cy="22" r="3"/>
+                          </g>
+                          <circle cx="271" cy="8" r="6" fill="none" stroke="#B23A20" stroke-width="2"/>
+                          <circle cx="271" cy="8" r="2.6" fill="#B23A20"/>
+                        </svg>
+                        <div class="spr-chart-axis" aria-hidden="true"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+                      </div>
+                      <div class="spr-data-foot"><span>Requests arrive from the form and email</span><span class="spr-sync"><i aria-hidden="true"></i>in sync</span></div>
+                    </div>
+
+                    <div class="spr-card spr-card--settings">
+                      <div class="spr-card-head">
+                        <span class="spr-card-title">Settings</span>
+                        <span class="spr-card-tag">saved</span>
+                      </div>
+                      <ul class="spr-toggles">
+                        <li><span>Notifications</span><span class="spr-toggle is-on" aria-hidden="true"><i></i></span></li>
+                        <li><span>Auto-reply</span><span class="spr-toggle" aria-hidden="true"><i></i></span></li>
+                        <li><span>Team access</span><span class="spr-toggle is-on" aria-hidden="true"><i></i></span></li>
+                        <li><span>Weekly summary</span><span class="spr-toggle is-on" aria-hidden="true"><i></i></span></li>
+                      </ul>
+                      <p class="spr-settings-foot">Changes are saved instantly</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </figure>
+          <p class="stage-caption">A visual etude: fictional data and names, not a client project.</p>
+          <div class="panel-copy">
+            <div class="panel-copy-head">
+              <p class="panel-kicker">Stop 04 · The product shell</p>
+              <h3>The whole thing. From idea to launch.</h3>
+            </div>
+            <div class="panel-copy-body">
+              <p>A complete product: core, interface, logic, automation — and AI where it’s useful. Nothing lives apart; everything answers to one intent.</p>
+              <p>The intent reaches launch intact. And launch is not the finish line — it’s the start of the product’s life.</p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="approach section" id="approach" aria-labelledby="approach-title">
+    <div class="wrap approach-wrap">
+      <div class="section-head">
+        <div class="section-head-main">
+          <p class="kicker"><span class="kicker-no">02</span>How the work is done</p>
+          <h2 class="display" id="approach-title"><span class="h-line">First the core.</span> <span class="h-line h-line--em">Then everything else.</span></h2>
+        </div>
+        <p class="section-intro">A good product starts not with a screen or a model, but with a question: what is actually needed here? The answer is the core — the thing without which the problem isn’t solved. Everything else is built around it and tested against it.</p>
+      </div>
+
+      <ol class="principles">
+        <li class="principle">
+          <span class="principle-no" aria-hidden="true">01</span>
+          <h3 class="principle-title">One author. One standard.</h3>
+          <p class="principle-text">One person carries the work — from the first conversation to launch. The result has one author and one address for questions: the intent doesn’t get lost in the handoff.</p>
+        </li>
+        <li class="principle">
+          <span class="principle-no" aria-hidden="true">02</span>
+          <h3 class="principle-title">Taste is part of the work.</h3>
+          <p class="principle-text">Taste isn’t a final polish; it’s part of the work from the start: what to remove, what to keep, where to stay silent. It’s tested as strictly as logic: beautiful but unclear is not taste — it’s decoration.</p>
+        </li>
+        <li class="principle">
+          <span class="principle-no" aria-hidden="true">03</span>
+          <h3 class="principle-title">I ship only what I want to show.</h3>
+          <p class="principle-text">Done means a result worth showing, not one hidden behind caveats. No “finish it later” promises: if the work isn’t worth opening in front of you, it isn’t finished.</p>
+        </li>
+      </ol>
+    </div>
+    <div class="approach-rings" aria-hidden="true">
+      <svg viewBox="0 0 620 620" focusable="false">
+        <g fill="none" stroke="currentColor" stroke-width="1">
+          <circle cx="310" cy="310" r="300"/>
+          <circle cx="310" cy="310" r="248"/>
+          <circle cx="310" cy="310" r="196"/>
+          <circle cx="310" cy="310" r="144"/>
+          <circle cx="310" cy="310" r="92"/>
+          <circle cx="310" cy="310" r="40"/>
+        </g>
+        <circle cx="310" cy="310" r="13" fill="#B23A20"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact-grid">
+      <div class="contact-main">
+        <p class="kicker kicker--dark"><span class="kicker-no">03</span>The next step</p>
+        <h2 class="display contact-title" id="contact-title"><span class="h-line">Got an idea?</span> <span class="h-line h-line--em">Let’s start with the core.</span></h2>
+      </div>
+      <div class="contact-side">
+        <p class="contact-invite">Tell me in your own words what you want to make. No hundred-page brief — the idea itself is enough to understand the task and suggest the next step.</p>
+        <a class="btn btn--light btn--xl" href="https://t.me/Vensus137" target="_blank" rel="noopener" aria-label="Message me on Telegram — opens in a new tab">Message me on Telegram<svg class="ico" aria-hidden="true" focusable="false"><use href="#i-arrow-ur"/></svg></a>
+        <p class="contact-note"><span class="contact-sig">I read and answer every message myself.</span></p>
+      </div>
+      <div class="contact-rings" aria-hidden="true">
+        <svg viewBox="0 0 560 560" focusable="false">
+          <g fill="none" stroke="currentColor" stroke-width="1">
+            <circle cx="280" cy="280" r="268"/>
+            <circle cx="280" cy="280" r="218"/>
+            <circle cx="280" cy="280" r="168"/>
+            <circle cx="280" cy="280" r="118"/>
+            <circle cx="280" cy="280" r="68"/>
+          </g>
+          <path d="M48 280a232 232 0 0 1 232-232" fill="none" stroke="#B23A20" stroke-width="2"/>
+          <circle cx="280" cy="280" r="10" fill="#B23A20"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <p class="footer-copy">© Coreness</p>
+    <div class="footer-links">
+      <a href="https://t.me/Vensus137" target="_blank" rel="noopener" aria-label="Telegram — opens in a new tab">Telegram<svg class="ico" aria-hidden="true" focusable="false"><use href="#i-arrow-ur"/></svg></a>
+      <a href="https://github.com/Vensus137" target="_blank" rel="noopener" aria-label="GitHub — opens in a new tab">GitHub<svg class="ico" aria-hidden="true" focusable="false"><use href="#i-arrow-ur"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/site.js" defer></script>
+</body>
+</html>

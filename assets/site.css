@@ -190,6 +190,7 @@ img, svg { display: block; }
 .core-figure figcaption {
   margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--rule);
   font: 500 10.5px/1.5 var(--mono); letter-spacing: .09em; text-transform: uppercase; color: var(--muted);
+  text-wrap: balance;
 }
 
 /* --------------------------------------------------------------- sections */
@@ -298,6 +299,7 @@ img, svg { display: block; }
   --sp-line: #CFC5AF;
   --sp-card: #FAF6EC;
   --sp-ok: #2C6A47;
+  --sp-ok-deep: #235E3D;
   background-color: var(--sp-bg);
   background-image: radial-gradient(rgba(21, 19, 15, .13) .55px, transparent .6px);
   background-size: 1.5em 1.5em;
@@ -328,8 +330,8 @@ img, svg { display: block; }
 .sp-step-no { font: 500 .7em/1 var(--mono); letter-spacing: .12em; color: var(--sp-soft); }
 .sp-step-label { font: 500 .9em/1.25 var(--sans); color: var(--sp-ink); }
 .sp-step-time { font: 500 .68em/1.2 var(--mono); letter-spacing: .06em; color: var(--sp-soft); }
-.sp-step.is-done .sp-step-no { color: var(--sp-ok); }
-.sp-step.is-current .sp-step-no, .sp-step.is-current .sp-step-label { color: var(--accent); }
+.sp-step.is-done .sp-step-no { color: var(--sp-ok-deep); }
+.sp-step.is-current .sp-step-no, .sp-step.is-current .sp-step-label { color: var(--accent-deep); }
 
 .sp-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, .76fr); gap: 1em; flex: 1; align-items: stretch; }
 .sp-decision {
@@ -654,9 +656,9 @@ img, svg { display: block; }
 .contact-side { display: flex; flex-direction: column; align-items: flex-start; padding-bottom: 4px; }
 .contact-invite { max-width: 40ch; font-size: clamp(16px, 1.3vw, 18.5px); line-height: 1.62; color: rgba(245, 241, 232, .82); text-wrap: pretty; }
 .contact-side .btn { margin-top: clamp(22px, 2.6vw, 32px); }
-.contact-note { margin-top: 18px; }
-.contact-sig { position: relative; padding-left: 26px; font-family: var(--serif); font-style: italic; font-size: 1.2rem; color: var(--paper); }
-.contact-sig::before { content: ""; position: absolute; left: 0; top: 50%; width: 16px; height: 1px; background: var(--accent-bright); }
+.contact-note { position: relative; margin-top: 18px; padding-left: 26px; text-wrap: balance; }
+.contact-note::before { content: ""; position: absolute; left: 0; top: 15px; width: 16px; height: 1px; background: var(--accent-bright); }
+.contact-sig { font-family: var(--serif); font-style: italic; font-size: 1.2rem; color: var(--paper); }
 .contact-rings { position: absolute; right: -150px; bottom: -225px; width: 560px; color: rgba(245, 241, 232, .16); pointer-events: none; z-index: 0; }
 .contact-rings svg { width: 100%; height: auto; }
 .contact :focus-visible { outline-color: var(--accent-bright); }
@@ -689,6 +691,11 @@ img, svg { display: block; }
   .contact-rings { right: -260px; bottom: -300px; width: 480px; opacity: .45; }
 }
 
+/* 901–1199: a wider contact column keeps the EN note on one line, as on desktop. */
+@media (min-width: 901px) and (max-width: 1199px) {
+  .contact-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 384px); }
+}
+
 /* Low laptop viewports: the poster shrinks before the first-screen CTA goes under the fold. */
 @media (min-width: 901px) and (max-height: 820px) {
   .hero { padding-block: 30px 42px; }
@@ -696,6 +703,11 @@ img, svg { display: block; }
   .hero-body { margin-top: 24px; }
   .hero-actions { margin-top: 22px; }
   .hero-lede { line-height: 1.5; }
+}
+
+/* The EN slogan's italic third line is wider than the RU one: keep it on one line on desktop. */
+@media (min-width: 901px) {
+  html[lang="en"] .hero-title { font-size: clamp(3.9rem, min(11vw, 18.8vh), 10.4rem); }
 }
 
 @media (max-width: 900px) {
@@ -875,6 +887,10 @@ img, svg { display: block; }
   .sp-stamp { display: none; }
   .sa-doc-head { flex-direction: column; gap: .25em; }
   .spr-step { font-size: .72em; }
+}
+
+@media (max-width: 340px) {
+  .stage-bar { gap: 5px; padding: 10px 9px; letter-spacing: .05em; }
 }
 
 @media (max-width: 350px) {

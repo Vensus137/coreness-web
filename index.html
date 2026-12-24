@@ -8,9 +8,59 @@
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#F5F1E8">
 <link rel="canonical" href="https://coreness.tech/">
+<link rel="alternate" hreflang="ru" href="https://coreness.tech/">
+<link rel="alternate" hreflang="en" href="https://coreness.tech/en/">
+<link rel="alternate" hreflang="x-default" href="https://coreness.tech/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Coreness">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Coreness — независимая мастерская цифровых продуктов и AI-решений">
+<meta property="og:description" content="Красиво. Умно. До конца. Цифровые продукты и AI-решения — от маленькой идеи до продукта целиком. Один автор, один стандарт. Обсудить идею — в Telegram.">
+<meta property="og:url" content="https://coreness.tech/">
+<meta property="og:image" content="https://coreness.tech/og/ru.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Coreness — независимая мастерская цифровых продуктов и AI-решений. Красиво. Умно. До конца.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Coreness — независимая мастерская цифровых продуктов и AI-решений">
+<meta name="twitter:description" content="Красиво. Умно. До конца. Цифровые продукты и AI-решения — от маленькой идеи до продукта целиком. Один автор, один стандарт. Обсудить идею — в Telegram.">
+<meta name="twitter:image" content="https://coreness.tech/og/ru.png">
+<meta name="twitter:image:alt" content="Coreness — независимая мастерская цифровых продуктов и AI-решений. Красиво. Умно. До конца.">
+<script>
+document.documentElement.className = 'js';
+(function () {
+  var KEY = 'coreness:lang';
+  var isFile = location.protocol === 'file:';
+  document.addEventListener('click', function (ev) {
+    if (ev.defaultPrevented || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+    var a = ev.target && ev.target.closest ? ev.target.closest('[data-lang]') : null;
+    if (!a || (a.target && a.target !== '_self')) return;
+    var to = a.getAttribute('data-lang');
+    ev.preventDefault();
+    location.href = to === 'en' ? (isFile ? 'en/index.html?lang=en' : 'en/?lang=en') : '?lang=ru';
+  });
+  var stored = null;
+  var q = /[?&]lang=(ru|en)(?:&|$)/.exec(location.search);
+  try { stored = localStorage.getItem(KEY); } catch (e) {}
+  if (q && q[1] === 'en') {
+    try { localStorage.setItem(KEY, 'en'); } catch (e) {}
+    location.replace((isFile ? 'en/index.html' : 'en/') + '?lang=en' + location.hash);
+    return;
+  }
+  if (q && q[1] === 'ru') {
+    try { localStorage.setItem(KEY, 'ru'); } catch (e) {}
+    return;
+  }
+  if (stored === 'ru') return;
+  if (stored === 'en') { location.replace((isFile ? 'en/index.html' : 'en/') + location.hash); return; }
+  var lang = '';
+  try { lang = (navigator.languages && navigator.languages[0]) || navigator.language || ''; } catch (e) {}
+  if (/^en/i.test(lang)) location.replace((isFile ? 'en/index.html' : 'en/') + location.hash);
+})();
+</script>
 <link rel="stylesheet" href="assets/site.css">
-<script>document.documentElement.className = 'js';</script>
 </head>
 <body>
 <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
@@ -47,7 +97,7 @@
       <div class="lang-switch" data-lang-switch role="group" aria-label="Язык страницы">
         <a href="?lang=ru" lang="ru" data-lang="ru" aria-current="true" aria-label="RU — русская версия">RU</a>
         <span class="lang-sep" aria-hidden="true">/</span>
-        <a href="en/?lang=en" lang="en" data-lang="en" aria-label="EN — English version">EN</a>
+        <a href="en/index.html?lang=en" lang="en" data-lang="en" aria-label="EN — English version">EN</a>
       </div>
       <a class="header-tg" href="https://t.me/Vensus137" target="_blank" rel="noopener" aria-label="Написать в Telegram — откроется в новой вкладке">Telegram<svg class="ico" aria-hidden="true" focusable="false"><use href="#i-arrow-ur"/></svg></a>
     </div>
@@ -298,7 +348,7 @@
                     <span class="sa-doc-title">Заявка на автоматизацию</span>
                   </div>
                   <div class="sa-doc">
-                    <p>Здравствуйте! Спасибо, что подробно описали задачу.</p>
+                    <p>Здравствуйте! Спасибо, что подробно описали задачу. Когда вы хотели бы запустить продукт?</p>
                     <p class="sa-target">Похоже, вам нужен не новый инструмент, а один понятный сценарий: заявки собираются в одном месте, а вы видите, что требует ответа.</p>
                   </div>
 
@@ -320,7 +370,7 @@
                         <span class="sa-mini">Черновик готов</span>
                         <span class="sa-draft-meta">одно предложение</span>
                       </div>
-                      <p class="sa-draft-text">Предлагаю короткий разговор: набросаем сценарий и станет понятно, с чего начать.</p>
+                      <p class="sa-draft-text">Предлагаю короткий разговор: набросаю сценарий — и станет понятно, с чего начать.</p>
                       <div class="sa-assist-foot">
                         <span class="sa-actions">
                           <span class="sa-btn sa-btn--accept">Принять</span>
