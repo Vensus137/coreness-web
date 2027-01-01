@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "version": "0.22.21",
+  "releasedAt": "2027-01-01T18:45:42.617Z",
+  "keyId": "677b385abc7e",
+  "notes": "0.22.21 — один Check в Qoder, один тип селекторов и без сноски Models.\n\nГлавное:\n- Qoder: вместо Check token и Check node — одна кнопка Check в строке Node. Она проверяет токен у Qoder, затем опрашивает ноды, записывает ноду, которая ответила, и её адрес появляется в строке Node (до первой проверки без закреплённой ноды там по-прежнему «from the node map»). В строке токена остались Save token и Clear token. Итог проверки — слово в полосе Connection: Accepted, Refused, No answer, No verdict или Not saved.\n- Qoder: сноска под Models («Which of these the agent uses, and with what effort, is chosen in DSH → Models.») убрана.\n- Селекторы: теперь один тип на всей странице — залитая пилюля как в DSH. Она стоит и в строках (Team prompt, Sound, Access), и в полях: Provider/Model/Reasoning effort в Spectrum, модели и Reasoning effort в Qoder, модели в Media, транспорт в редакторе MCP. Рамка и синяя обводка у селекторов ушли; поля ввода (URL, возраста, контекст, токен, MCP) остались с рамкой.\n- Документация, браузерный контракт и fast-тесты обновлены; fast-слой — 11 файлов и не больше 3 000 строк.\n\nЭто preview-сборка; установить или обновить её можно из попапа Check for updates в Coreness → General на preview-установке. Стабильный канал остаётся на 0.22.18.\n",
+  "archive": {
+    "path": "releases/0.22.21/archive.tgz.enc",
+    "sha256": "80c8518c13cc5cdcce4f82269f3fe74904aff588912078f993c18fefa0356562",
+    "size": 1183220
+  },
+  "installer": {
+    "path": "releases/0.22.21/installer.mjs.enc",
+    "sha256": "27d39a16c45ae14dd810508425884591f09188aea591b261c7b04bafcb33bce8",
+    "size": 214865
+  }
+}
