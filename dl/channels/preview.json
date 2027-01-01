@@ -3,17 +3,17 @@
   "channel": "preview",
   "release": {
     "schema": 1,
-    "version": "0.22.19",
-    "releasedAt": "2027-01-01T14:36:41.837Z",
+    "version": "0.22.20",
+    "releasedAt": "2027-01-01T16:57:38.530Z",
     "keyId": "677b385abc7e",
-    "notes": "0.22.19 — компактные настройки в строках, переключатели и сохранение без кнопки Save.\n\nГлавное:\n- General, Spectrum и Media перестроены под обычные строки настроек: заголовок группы над карточкой, строки с названием, однострочным описанием и контролом справа. Вводные абзацы со страниц Spectrum, Media, Qoder и MCP убраны; заголовок Qoder теперь `Qoder`, у MCP остаётся `MCP servers` со счётчиком.\n- General: пять групп — Agent team, Page fetch, Proxy, Automatic housekeeping и Completion sound. Вместо чекбоксов — переключатели. Agent team — один селектор из трёх режимов: Default, Coreness prompt, Coreness prompt + review (запись обоих флагов одной операцией). Proxy получил раскрывающуюся строку Apply to с итогом Off / Page fetch / All traffic и двумя переключателями внутри; Completion sound — переключатель, селектор из 19 звуков с кнопкой проигрывания у каждого и компактной кнопкой проигрывания и громкость.\n- Кнопки Save в General и Spectrum убраны. URL прокси и возрасты автоматической уборки сохраняются по blur/Enter; невалидный черновик остаётся в поле с пометкой, отказ пишет Not saved. New chats сохраняются автоматически, когда выбранная комбинация полностью валидна и отличается от сохранённой; неполный или невалидный выбор ничего не пишет и оставляет старые значения, а ошибка проверки показывается строкой в карточке.\n- Новый URL прокси, сохранённый при включённом All traffic, применяется к действующей политике сразу — без Check и без перезапуска.\n- Media: Images и Video — группы с переключателями; строки моделей, Remove и Add сохранены.\n- Qoder сохраняет свой токен, провайдер, модели и веб-поиск с явными действиями, MCP — карточки серверов и редактор; ключ QwenCloud Token Plan по-прежнему настраивается в DSH → Models.\n- Документация обновлена: PROJECT.md, README.md и README пакетов.\n\nЭто preview-сборка; установить или обновить её можно из попапа Check for updates в Coreness → General на preview-установке. Стабильный канал остаётся на 0.22.17.\n",
+    "notes": "0.22.20 — новый порядок и вид General, удобное меню звука, Qoder на общих строках и Spectrum в пользовательских текстах.\n\nГлавное:\n- General: четыре группы в порядке Agent team and page fetch (одна группа из двух строк — Team prompt и Use the improved page fetch), Automatic housekeeping, Completion sound и Proxy (последняя). Сноска под Automatic housekeeping убрана.\n- Completion sound: меню выбора звука при нехватке места раскрывается вверх и остаётся в пределах панели; открытие меню не прокручивает и не сдвигает страницу. Кнопка проигрывания стоит вплотную к пилюле (8px) и не смещается при смене пресета; подпись пресета не обрезается.\n- Qoder перестроен на общие группы и строки: Connection (Personal access token и Node), Web search (переключатель Use Qoder for web search вместо чекбокса), Models (строки моделей, Add a model, Reset to defaults / Cancel / Apply). Длинные сноски убраны, описания строк короче; Models указывает на DSH → Models.\n- Имя Spectrum: пользовательские тексты — подсказка Team, ошибки и статусы настройки Spectrum, сообщения команд /main_activate и /permission, служебное сообщение при замене чата (handoff) и README — говорят Spectrum. Main остаётся техническим именем (preset main, команда /main_activate, промпт, описания инструментов, логи, консоль, README пакетов).\n- Spectrum: сноска под New chats убрана (DSH → Models остаётся в условиях). Media: описания Images и Video говорят, что используется только QwenCloud Token Plan. MCP: убраны две поясняющие строки (про Authorization/Bearer и про запись только показанных полей).\n- Документация, браузерный контракт и fast-тесты обновлены; fast-слой — 11 файлов и не больше 3 000 строк, превышение любого лимита теперь валит проверку verify.\n\nЭто preview-сборка; установить или обновить её можно из попапа Check for updates в Coreness → General на preview-установке. Стабильный канал остаётся на 0.22.18.\n",
     "archive": {
-      "path": "releases/0.22.19/archive.tgz.enc",
-      "sha256": "3d2dc88781026c78c64ac3e427ca34037040fa66f6eb8c9e8e66ba9129d4fdaa",
-      "size": 1181868
+      "path": "releases/0.22.20/archive.tgz.enc",
+      "sha256": "1384f84fdc28d5ffcdf354545bd626c921f16c2d0e1ab38f37fbb6bcab95a9df",
+      "size": 1182830
     },
     "installer": {
-      "path": "releases/0.22.19/installer.mjs.enc",
+      "path": "releases/0.22.20/installer.mjs.enc",
       "sha256": "27d39a16c45ae14dd810508425884591f09188aea591b261c7b04bafcb33bce8",
       "size": 214865
     }
