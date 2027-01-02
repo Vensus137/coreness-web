@@ -1,5 +1,21 @@
 {
   "schema": 1,
   "channel": "stable",
-  "release": null
+  "release": {
+    "schema": 1,
+    "version": "0.24.0",
+    "releasedAt": "2027-01-02T01:45:13.968Z",
+    "keyId": "677b385abc7e",
+    "notes": "0.24.0 — Coreness переезжает на coreness.ru/dsh/releases.\n\nГлавное:\n- Сайт и файлы обновлений теперь на https://coreness.ru/dsh/releases. Старый адрес coreness.tech/dl и старые setup-файлы больше не поддерживаются.\n- Ссылка на установку постоянная: https://coreness.ru/dsh/releases/Coreness-Setup.cmd для stable и https://coreness.ru/dsh/releases/Coreness-Setup-Preview.cmd для preview. Ссылку можно передавать, токен — отдельно.\n- Setup больше не содержит токен: при запуске в том же окне CMD введите токен доступа. Неверный токен останавливает установку до изменения профиля.\n- Установленный Coreness обновляется с нового адреса через General → Check for updates; токен сохраняется в локальном состоянии установки.\n- Если Coreness уже установлен, запусти новую ссылку и введи токен: установщик перейдёт на новый адрес.\n",
+    "archive": {
+      "path": "0.24.0/archive.tgz.enc",
+      "sha256": "cfaef91f0161cdd87e558a469f731125d99f7a713e9cca43f3de827f696cf5ca",
+      "size": 1189990
+    },
+    "installer": {
+      "path": "0.24.0/installer.mjs.enc",
+      "sha256": "e3a84ad0fb8e2ffc51c4b203205bf33d9ec1ddfa4cdcd13dfcd7fb83a7eff784",
+      "size": 215500
+    }
+  }
 }
