@@ -2,15 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://coreness.tech/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://coreness.tech/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://coreness.tech/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://coreness.tech/"/>
+    <loc>https://coreness.ru/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://coreness.ru/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://coreness.ru/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://coreness.ru/"/>
   </url>
   <url>
-    <loc>https://coreness.tech/en/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://coreness.tech/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://coreness.tech/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://coreness.tech/"/>
+    <loc>https://coreness.ru/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://coreness.ru/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://coreness.ru/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://coreness.ru/"/>
   </url>
 </urlset>
