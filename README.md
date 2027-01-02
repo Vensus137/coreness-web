@@ -1,6 +1,6 @@
 # Coreness — the studio site
 
-The source of [coreness.tech](https://coreness.tech): a bilingual one-page site for **Coreness — an independent studio of digital products and applied AI**. The page is a poster: the slogan, a product still life, four visual etudes under “Scale”, the approach, and a dark contact band that leads to Telegram.
+The source of [coreness.ru](https://coreness.ru): a bilingual one-page site for **Coreness — an independent studio of digital products and applied AI**. The page is a poster: the slogan, a product still life, four visual etudes under “Scale”, the approach, and a dark contact band that leads to Telegram.
 
 The site is static: HTML, one shared stylesheet, one small script for the tabs, and two link-preview cards. There is no build step, no framework, no external requests, and no font downloads.
 
@@ -14,9 +14,10 @@ GitHub Pages serves the site from the `gh-pages` branch; this branch keeps the n
 - `assets/site.js` — the WAI-ARIA tabs of the “Scale” block (progressive enhancement; without JavaScript all four panels read in order);
 - `og/ru.png`, `og/en.png` — 1200×630 link-preview cards for each language;
 - `favicon.svg` — the mark;
-- `CNAME`, `robots.txt`, `sitemap.xml` — the domain, the crawlers, and both language addresses with `hreflang` alternatives.
+- `CNAME`, `robots.txt`, `sitemap.xml` — the domain, the crawlers, and both language addresses with `hreflang` alternatives;
+- `dsh/releases/` — the product’s static release files (channel manifests, release records, encrypted archive and installer, bootstrap, setup files), published separately under `/dsh/releases/`; the studio page itself has no download link.
 
-`main` holds this note and `LICENSE`; `gh-pages` holds the site above.
+`main` holds this note and `LICENSE`; `gh-pages` holds the site above and the product release files under `dsh/releases/`.
 
 ## Language choice
 
